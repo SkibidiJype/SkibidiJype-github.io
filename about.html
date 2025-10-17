@@ -1,0 +1,270 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me | Jhudiel Patrick Agang</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      background-color: #0f0f0f;
+      color: #fff;
+      font-family: "Segoe UI", sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    header, footer {
+      background-color: #111;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    nav {
+      background-color: #1a1a1a;
+      text-align: center;
+      padding: 10px 0;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: inline-flex;
+      gap: 20px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 10px 18px;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+    }
+
+    nav a:hover,
+    nav a:focus,
+    nav a.active {
+      background-color: #ff7b00;
+      box-shadow: 0 0 15px #ff7b00;
+      color: #111;
+    }
+
+    main {
+      display: flex;
+      padding: 40px;
+    }
+
+    .sidebar {
+      width: 220px;
+      background-color: #141414;
+      color: white;
+      padding: 25px;
+      border-radius: 15px;
+      margin-right: 25px;
+      height: fit-content;
+      position: sticky;
+      top: 25px;
+      box-shadow: 0 0 15px rgba(255, 123, 0, 0.3);
+    }
+
+    .sidebar h3 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #ff7b00; 
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .sidebar button {
+      display: block;
+      width: 100%;
+      padding: 14px;
+      margin: 10px 0;
+      border: none;
+      background-color: #1f1f1f;
+      color: white;
+      font-weight: bold;
+      font-size: 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .sidebar button:hover {
+      background-color: #ff7b00;
+      color: #111;
+      box-shadow: 0 0 20px #ff7b00;
+      transform: scale(1.05);
+    }
+
+    .content {
+      flex: 1;
+    }
+
+    .bio {
+      text-align: center;
+      margin-bottom: 40px;
+      background-color: #1a1a1a;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(255, 123, 0, 0.3);
+      opacity: 0;
+      animation: fadeIn 1s ease-in forwards;
+    }
+
+    .bio img {
+      width: 250px;
+      height: auto;
+      border-radius: 15px;
+      margin-top: 20px;
+      box-shadow: 0 0 20px rgba(255, 123, 0, 0.4);
+    }
+
+    .hobby-section {
+      background-color: #1a1a1a;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(255, 123, 0, 0.25);
+      padding: 25px;
+      margin-bottom: 40px;
+      transition: all 0.3s ease;
+      opacity: 0;
+      animation: fadeIn 1s ease-in forwards;
+    }
+
+    .hobby-section:hover {
+      box-shadow: 0 0 25px rgba(255, 123, 0, 0.5);
+      transform: translateY(-3px);
+    }
+
+    .hobby-section img {
+      width: 100%;
+      max-width: 700px;
+      height: 400px;
+      object-fit: cover;
+      border-radius: 10px;
+      display: block;
+      margin: 0 auto 20px;
+      box-shadow: 0 0 15px rgba(255, 123, 0, 0.3);
+    }
+
+    .hobby-section h4 {
+      color: #ff7b00;
+      font-size: 22px;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    .hobby-section p {
+      color: #ddd;
+      font-size: 15px;
+      text-align: center;
+      line-height: 1.6;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .bio,
+      .hobby-section {
+        animation: none;
+        opacity: 1;
+      }
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>About Me</h1>
+    <p>Get to know more about who I am and what I love doing.</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="#bio" class="active">About Me</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="mobile-hobbies">
+  <button onclick="scrollToSection('bio')">About Me</button>
+  <button onclick="scrollToSection('photography')">Photography</button>
+  <button onclick="scrollToSection('videoediting')">Video Editing</button>
+  <button onclick="scrollToSection('gaming')">Gaming</button>
+  <button onclick="scrollToSection('graphicdesign')">Graphic Design</button>
+  <button onclick="scrollToSection('coding')">Coding</button>
+</div>
+
+
+
+  <main>
+    <aside class="sidebar">
+      <h3>Hobbies</h3>
+      <button onclick="scrollToSection('bio')">About Me</button>
+      <button onclick="scrollToSection('photography')">Photography</button>
+      <button onclick="scrollToSection('videoediting')">Video Editing</button>
+      <button onclick="scrollToSection('gaming')">Gaming</button>
+      <button onclick="scrollToSection('graphicdesign')">Graphic Design</button>
+      <button onclick="scrollToSection('coding')">Coding</button>
+    </aside>
+
+    <div class="content">
+      <section id="bio" class="bio">
+        <h2>Hi, I'm Jhudiel Patrick Agang!</h2>
+        <p>I’m a BSIT student who’s passionate about programming, photography, and videography. I love combining creativity and technology to make something meaningful. My dream is to become a skilled developer and content creator. I’m constantly learning and improving my craft.</p>
+        <img src="MyPhoto.jpg" alt="My Photo">
+      </section>
+
+      <section id="photography" class="hobby-section">
+        <h4>Photography</h4>
+        <img src="photography.jpg" alt="Photography">
+        <p>I enjoy capturing moments through my lens, whether it’s landscapes, portraits, or candid shots. Every photo tells a story and reflects emotion.</p>
+      </section>
+
+      <section id="videoediting" class="hobby-section">
+        <h4>Video Editing</h4>
+        <img src="videography.jpg" alt="Video Editing">
+        <p>Editing videos is like storytelling — combining visuals, sound, and timing to make something creative and powerful.</p>
+      </section>
+
+      <section id="gaming" class="hobby-section">
+        <h4>Gaming</h4>
+        <img src="gaming.jpg" alt="Gaming">
+        <p>Gaming sharpens my strategy, patience, and teamwork. It’s also one of my favorite ways to relax after a busy day.</p>
+      </section>
+
+      <section id="graphicdesign" class="hobby-section">
+        <h4>Graphic Design</h4>
+        <img src="graphicdesign.jpg" alt="Graphic Design">
+        <p>I create digital designs that mix simplicity with creativity — from logos to layouts and digital art pieces.</p>
+      </section>
+
+      <section id="coding" class="hobby-section">
+        <h4>Coding</h4>
+        <img src="coding.jpg" alt="Coding">
+        <p>Coding helps me bring ideas to life. I enjoy solving problems and building useful, creative projects that make an impact.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Jhudiel Patrick Agang | Email: jhudielpatrickgagang@gmail.com</p>
+  </footer>
+
+  <script>
+    function scrollToSection(id) {
+      document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+    }
+  </script>
+
+</body>
+</html>

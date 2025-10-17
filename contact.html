@@ -1,0 +1,135 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Jhudiel Patrick Agang</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      background-color: #0e0e0e;
+      color: white;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 0 20px 0;
+      color: white;
+    }
+
+    header h1 {
+      color: white;
+      text-shadow: 0 0 15px #ff7b00;
+    }
+
+    header p {
+      color: #ccc;
+    }
+
+    nav {
+      background-color: #1a1a1a;
+      text-align: center;
+      box-shadow: 0 0 15px #ff7b00;
+    }
+
+    nav ul {
+      list-style: none;
+      display: inline-block;
+      padding: 0;
+      margin: 0;
+    }
+
+    nav ul li {
+      display: inline-block;
+      margin: 0 20px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      padding: 10px 20px;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover,
+    nav ul li a.active {
+      background-color: #ff7b00;
+      color: black;
+      box-shadow: 0 0 15px #ff7b00;
+    }
+
+    main {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 60vh;
+      padding: 20px;
+    }
+
+    .contact {
+      background-color: #121212;
+      border-radius: 15px;
+      padding: 40px;
+      max-width: 600px;
+      width: 90%;
+      box-shadow: 0 0 25px rgba(255, 123, 0, 0.4);
+      text-align: center;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    .contact h2 {
+      color: #ff7b00;
+      text-shadow: 0 0 10px #ff7b00;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      color: #ccc;
+      border-top: 1px solid #222;
+      box-shadow: 0 0 10px #ff7b00;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Contact Me</h1>
+    <p>Let’s stay connected!</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Me</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="contact">
+      <h2>Get in Touch</h2>
+      <p>If you’d like to reach me, here are my details:</p>
+      <p><strong>Email:</strong> jhudielpatrickgagang@gmail.com</p>
+      <p><strong>Facebook:</strong> Jhudiel Patrick</p>
+      <p><strong>Instagram:</strong> @jypedeesnhatz</p>
+      <p><strong>Phone number:</strong> 0996 767 6767</p>
+      <p>Feel free to send me a message anytime!</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Jhudiel Patrick Agang | Email: jhudielpatrickgagang@gmail.com</p>
+  </footer>
+
+</body>
+</html>
